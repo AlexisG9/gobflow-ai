@@ -1,0 +1,13 @@
+# GobFlow-AI · Python 3.11 o 3.12
+crewai==1.15.48
+streamlit==1.68.0
+fastapi==0.165.1
+uvicorn==0.55.0
+httpx==0.28.1
+pandas==3.1.2
+altair==6.3.0
+python-dotenv==1.2.4
+tzdata>=2024.1        # zonas horarias en Windows
+
+# Pruebas
+pytest>=8.0

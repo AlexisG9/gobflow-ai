@@ -1,0 +1,9 @@
+folio_tramite,curp,nombre_ciudadano,tipo_tramite,dep_encargada,estado_tramite,monto_pago,dias_resolucion
+GOB-2026-001,GUVR020223HMDFRR01,Ricardo Guerrero,Predial,Tesorería,Pagado,1450.0,1
+GOB-2026-002,ARMF020315MMDFRR02,Frida Arizmendi,Agua Potable,Tesorería,Pendiente de Pago,380.5,3
+GOB-2026-003,AARM800304MMDFRR03,Anabeli Arredondo,Licencia de Funcionamiento,Licencias,En Revisión Documental,2500.0,5
+GOB-2026-004,SARR010410HMDFRR04,Eduardo Sánchez,Constancia de Alineamiento,Desarrollo Urbano,Aprobado,890.0,2
+GOB-2026-005,OLAI950720HMDFRR05,Israel Olvera,Reporte de Bacheo,Servicios Urbanos,En Proceso,0.0,7
+GOB-2026-006,GUVR020223HMDFRR01,Ricardo Guerrero,Agua Potable,Tesorería,Pagado,420.0,1
+GOB-2026-007,GARC900101HMDFRR06,Carlos García,Predial,Tesorería,Adeudo Pendiente,3200.0,0
+GOB-2026-008,ARMF020315MMDFRR02,Frida Arizmendi,Permiso de Salubridad,Licencias,Rechazado,1200.0,4
