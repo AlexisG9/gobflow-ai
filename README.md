@@ -3,7 +3,7 @@
 **Proyecto final de Inteligencia Artificial · Universidad Anáhuac Puebla**
 Integrantes: Frida Arizmendi, Anabeli Arredondo, Ricardo Guerrero, Israel Olvera, Juan Eduardo Sánchez.
 
-**Repositorio:** `https://github.com/<usuario>/<repositorio>` ← *reemplazar por el enlace real antes de entregar*
+**Repositorio:** https://github.com/AlexisG9/gobflow-ai
 
 GobFlow-AI atiende solicitudes municipales escritas en lenguaje natural (adeudos de Predial y Agua, estatus de licencias, permisos y reportes) con un **sistema multiagente en CrewAI** que corre sobre un **LLM local (Ollama · Llama 3.2)**. El backend se expone mediante una **API FastAPI** (REST + Server-Sent Events) y una interfaz en **Streamlit** permite a un operador municipal ver en vivo el razonamiento de los agentes, revisar alertas de **veto normativo** y **aprobar, editar, re-ejecutar o escalar** cada respuesta antes de que llegue al ciudadano (**Human-in-the-Loop**).
 
