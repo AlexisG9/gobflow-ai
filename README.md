@@ -115,7 +115,7 @@ Documentación interactiva (Swagger/OpenAPI): `http://localhost:8000/docs`.
 
 ```powershell
 # 1) Clonar el repositorio
-git clone https://github.com/<usuario>/<repositorio>.git gobflow_streamlit
+git clone https://github.com/AlexisG9/gobflow-ai.git gobflow_streamlit
 cd gobflow_streamlit
 
 # 2) Entorno virtual con Python 3.12
@@ -142,7 +142,7 @@ streamlit run app.py
 ### 3.2 macOS / Linux
 
 ```bash
-git clone https://github.com/<usuario>/<repositorio>.git gobflow_streamlit
+git clone https://github.com/AlexisG9/gobflow-ai.git gobflow_streamlit
 cd gobflow_streamlit
 python3.12 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
